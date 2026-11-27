@@ -5,7 +5,7 @@
 
 # Hi, I'm Samhith 👋
 
-First-year CS student (electronics background) in Bengaluru. I build things end to end, compete on Kaggle, and like problems where messy data meets a clear metric.
+CS student (electronics background) in Bengaluru. I build things end to end, compete on Kaggle, and like problems where messy data meets a clear metric.
 
 ## What I'm working on
 
